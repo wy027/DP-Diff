@@ -24,15 +24,16 @@ Restored images are written to `outputs/` at their original resolution. The defa
 
 ## Training on RINH
 
-Place paired nighttime hazy images and clean daytime targets in the following directories. Matching filenames take priority. Indexed hazy variants can also share a clean JPEG target.
+RINH pairs each nighttime hazy image with a clean target of the same filename and dimensions. The training split contains 676 pairs and the test split contains 50 pairs. Both splits use the same directory layout.
 
 ```text
 datasets/RINH/train/
 ├── hazy/
-│   ├── scene001_01.png
-│   └── scene001_02.png
+│   ├── architecture_0.png
+│   └── architecture_1.png
 └── gt/
-    └── scene001.jpg
+    ├── architecture_0.png
+    └── architecture_1.png
 ```
 
 With the Stable Diffusion checkpoint in place, start training with
