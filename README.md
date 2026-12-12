@@ -46,4 +46,4 @@ With the Stable Diffusion checkpoint in place, start training with
 python train.py --config configs/train.yaml
 ```
 
-The [training configuration](configs/train.yaml) uses 512 × 512 crops, a batch size of 5, and a noise-prediction MSE loss. IRControlNet warms up for 5,000 steps at a learning rate of 3e-5. Joint training then uses 2e-5 for the original ControlNet parameter group and 6e-5 for the prompt parameter group. The run is configured for up to 25,000 steps and saves a checkpoint every 5,000 steps under `experiments/dp_diff/checkpoints/`. To evaluate the 20,000-step checkpoint from your run, set `inference.model_path` to `experiments/dp_diff/checkpoints/0020000.pt`.
+The [training configuration](configs/train.yaml) uses 512 × 512 crops, a batch size of 5, and a noise-prediction MSE loss. IRControlNet warms up for 5,000 steps at a learning rate of 3e-5. Joint training then uses 2e-5 for the original ControlNet parameter group and 6e-5 for the prompt parameter group.
